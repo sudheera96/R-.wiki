@@ -1,5 +1,7 @@
 **Histogram of hwy mpg values:**
+
 In [11]:
+
 ggplot(mpg,aes(x=hwy)) + geom_histogram(bins=20,fill='red',alpha=0.5)
 
 https://drive.google.com/file/d/12Nsc6iaPgRFR0OAS1x1xMV1Z9_3iXjup/view?usp=sharing
@@ -17,7 +19,9 @@ https://drive.google.com/open?id=1FqdL81iiaJCh3ANw6d1fHEeiCrRniLBj
 In [54]
 head(txhousing)
 Out[54]:
+
 # A tibble: 6 x 9
+
   city     year month sales    volume median listings inventory  date
   <chr>   <int> <int> <dbl>     <dbl>  <dbl>    <dbl>     <dbl> <dbl>
 1 Abilene  2000     1   72.  5380000. 71400.     701.      6.30 2000.
@@ -30,6 +34,7 @@ Out[54]:
 **Create a scatterplot of volume versus sales. Afterwards play around with alpha and color arguments to clarify information**.
 
 In [74]:
+
 pl <- ggplot(txhousing,aes(x=sales,y=volume)) + geom_point(color='blue',alpha=0.5)
 print(pl)
 
