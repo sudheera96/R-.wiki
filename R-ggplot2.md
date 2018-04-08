@@ -3,6 +3,7 @@
 In [11]:
 
 ggplot(mpg,aes(x=hwy)) + geom_histogram(bins=20,fill='red',alpha=0.5)
+![](https://drive.google.com/file/d/12Nsc6iaPgRFR0OAS1x1xMV1Z9_3iXjup/view?usp=sharing)
 
 []!https://drive.google.com/file/d/12Nsc6iaPgRFR0OAS1x1xMV1Z9_3iXjup/view?usp=sharing
 
